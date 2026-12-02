@@ -1,0 +1,12 @@
+import {z} from 'zod';
+export const email=z.string().trim().toLowerCase().email().max(255);
+export const password=z.string().min(10).max(128);
+export const signupSchema=z.object({name:z.string().trim().min(2).max(100),email,password});
+export const loginSchema=z.object({email,password:z.string().min(1)});
+export const cartSchema=z.object({variantId:z.string().uuid(),quantity:z.number().int().min(0).max(20)});
+export const addressSchema=z.object({label:z.string().max(30).default('Home'),recipient:z.string().min(2).max(100),line1:z.string().min(5).max(200),line2:z.string().max(200).default(''),city:z.string().min(2).max(100),state:z.string().min(2).max(100),postalCode:z.string().min(2).max(20),country:z.literal('NG').default('NG'),phone:z.string().min(7).max(25)});
+export const checkoutSchema=z.object({email,shipping:addressSchema,shippingMethod:z.enum(['standard','express']),couponCode:z.string().trim().max(40).optional().default('')});
+export const reviewSchema=z.object({productId:z.string().uuid(),rating:z.number().int().min(1).max(5),skinType:z.enum(['Dry','Oily','Combination','Sensitive','Normal']),comment:z.string().trim().min(8).max(1500)});
+export const productSchema=z.object({slug:z.string().regex(/^[a-z0-9-]{3,200}$/),name:z.string().min(3),brand:z.string().min(2),category:z.string().min(2),description:z.string().min(10),ingredients:z.string().min(2),howToUse:z.string().min(3),skinType:z.string().min(2),concerns:z.array(z.string()).default([]),images:z.array(z.string().url()).min(1),featured:z.boolean().default(false),bestSeller:z.boolean().default(false),active:z.boolean().default(true)});
+export const variantSchema=z.object({productId:z.string().uuid(),label:z.string().min(1),sku:z.string().min(3),priceMinor:z.number().int().positive(),stock:z.number().int().nonnegative()});
+export const couponSchema=z.object({code:z.string().regex(/^[A-Z0-9-]{3,40}$/),kind:z.enum(['percent','fixed']),value:z.number().int().positive(),minSubtotalMinor:z.number().int().nonnegative(),maxUses:z.number().int().positive(),expiresAt:z.string().datetime().nullable().default(null),active:z.boolean().default(true)});

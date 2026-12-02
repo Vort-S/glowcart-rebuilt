@@ -1,0 +1,5 @@
+import {it,expect} from 'vitest';import {cartSchema,checkoutSchema,signupSchema,reviewSchema} from '@/lib/validation';
+it('rejects negative cart quantity and tampered data',()=>{expect(cartSchema.safeParse({variantId:'00000000-0000-4000-8000-000000000000',quantity:-2}).success).toBe(false);expect(cartSchema.safeParse({variantId:'00000000-0000-4000-8000-000000000000',quantity:3,priceMinor:1}).success).toBe(true);});
+it('refuses bad email and weak password',()=>{expect(signupSchema.safeParse({name:'Ada',email:'not-an-email',password:'123'}).success).toBe(false);});
+it('refuses invalid address',()=>{expect(checkoutSchema.safeParse({email:'user@example.com',shipping:{recipient:'A',line1:'x',city:'',state:'',postalCode:'',phone:'',country:'NG'},shippingMethod:'standard'}).success).toBe(false);});
+it('reviews require a valid skin type, rating and comment',()=>{expect(reviewSchema.safeParse({productId:'00000000-0000-4000-8000-000000000000',rating:6,skinType:'Alien',comment:'bad'}).success).toBe(false);});

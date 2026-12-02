@@ -1,0 +1,1 @@
+import AuthForm from '@/components/auth-form';import {Suspense} from 'react';export default function Page(){return <Suspense fallback={<div className="container-page py-24">Loading...</div>}><AuthForm mode="reset"/></Suspense>}

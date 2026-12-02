@@ -1,0 +1,4 @@
+import {NextRequest,NextResponse} from 'next/server';
+import {db} from '@/db';import {users} from '@/db/schema';import {eq} from 'drizzle-orm';
+import {signupSchema} from '@/lib/validation';import {createSession,passwordHash,allowRequest} from '@/lib/auth';import {guard,fail,jsonError,getIp} from '@/lib/http';
+export async function POST(req:NextRequest){const denied=guard(req);if(denied)return denied;try{if(!await allowRequest('register:'+getIp(req),8,3600))return fail('Please try later',429);const input=signupSchema.parse(await req.json());const existed=await db.select({id:users.id}).from(users).where(eq(users.email,input.email)).limit(1);if(existed.length)return fail('Email already registered',409);const [user]=await db.insert(users).values({email:input.email,name:input.name,passwordHash:await passwordHash(input.password)}).returning({id:users.id});await createSession(user.id);return NextResponse.json({ok:true});}catch(e){return jsonError(e);}}

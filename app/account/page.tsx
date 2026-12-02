@@ -1,0 +1,1 @@
+import {redirect} from 'next/navigation';import {currentUser} from '@/lib/auth';import AccountClient from '@/components/account-client';export const metadata={title:'My account'};export default async function Page(){const u=await currentUser();if(!u)redirect('/login');return <AccountClient name={u.name}/>}

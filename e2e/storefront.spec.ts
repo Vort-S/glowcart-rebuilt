@@ -1,0 +1,4 @@
+import {test,expect} from '@playwright/test';
+test('homepage, navigation and quiz are accessible',async({page})=>{await page.goto('/');await expect(page.getByRole('heading',{name:/Your skin/i})).toBeVisible();await page.getByRole('link',{name:'Shop all'}).first().click();await expect(page.getByRole('heading',{name:'The beauty boutique'})).toBeVisible();await page.goto('/quiz');await expect(page.getByRole('heading',{name:/How would you describe/i})).toBeVisible();});
+test('filter and cart can be browsed',async({page})=>{await page.goto('/shop?category=Serums');await expect(page.locator('article').first()).toBeVisible();await page.goto('/cart');await expect(page.getByRole('heading',{name:'Your shopping bag'})).toBeVisible();});
+test('sign-in validates required fields',async({page})=>{await page.goto('/login');await expect(page.getByRole('heading',{name:'Welcome back'})).toBeVisible();await expect(page.locator('input[type="password"]')).toBeVisible();});

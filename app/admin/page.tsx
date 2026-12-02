@@ -1,0 +1,1 @@
+import {redirect} from 'next/navigation';import {currentUser} from '@/lib/auth';import AdminDashboard from '@/components/admin-dashboard';export const metadata={title:'Admin dashboard'};export default async function Page(){const u=await currentUser();if(!u)redirect('/login');if(u.role!=='admin')redirect('/account');return <AdminDashboard name={u.name}/>}

@@ -1,0 +1,1 @@
+import AuthForm from '@/components/auth-form';import {Suspense} from 'react';export const metadata={title:'Create account'};export default function Page(){return <Suspense fallback={<p className="container-page py-24">Loading...</p>}><AuthForm mode="register"/></Suspense>}

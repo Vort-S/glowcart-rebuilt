@@ -1,0 +1,8 @@
+import {NextResponse} from 'next/server';import {db} from '@/db';import {orders,orderItems,products,variants} from '@/db/schema';import {inArray,sql,asc} from 'drizzle-orm';import {currentUser} from '@/lib/auth';import {fail} from '@/lib/http';
+export async function GET(){const u=await currentUser();if(u?.role!=='admin')return fail('Admin only',403);
+ const paid=['paid','processing','shipped','delivered'];const [totals]=await db.select({orders:sql<number>`count(*)::int`,revenue:sql<number>`coalesce(sum(${orders.totalMinor}),0)::int`}).from(orders).where(inArray(orders.status,paid));
+ const [pending]=await db.select({total:sql<number>`count(*)::int`}).from(orders).where(inArray(orders.status,['pending']));
+ const low=await db.select({name:products.name,label:variants.label,stock:variants.stock}).from(variants).innerJoin(products,sql`${products.id}=${variants.productId}`).where(sql`${variants.stock}<8`).orderBy(asc(variants.stock)).limit(12);
+ const best=await db.select({name:orderItems.name,units:sql<number>`sum(${orderItems.quantity})::int`}).from(orderItems).innerJoin(orders,sql`${orders.id}=${orderItems.orderId}`).where(inArray(orders.status,paid)).groupBy(orderItems.name).orderBy(sql`sum(${orderItems.quantity}) desc`).limit(6);
+ const trend=await db.select({day:sql<string>`to_char(date_trunc('day',${orders.createdAt}), 'YYYY-MM-DD')`,sales:sql<number>`sum(${orders.totalMinor})::int`}).from(orders).where(inArray(orders.status,paid)).groupBy(sql`date_trunc('day',${orders.createdAt})`).orderBy(sql`date_trunc('day',${orders.createdAt})`).limit(30);
+ return NextResponse.json({totals,pending:pending.total,low,best,trend});}
