@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="540" viewBox="0 0 780 540" role="img" aria-label="Moisturizers collection illustration">
+<title>GlowCart Moisturizers collection illustration</title>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f8f5ee"/><stop offset="1" stop-color="#e5e2d8"/></linearGradient>
+<linearGradient id="vessel" x1="0" x2="1"><stop stop-color="#fff" stop-opacity=".88"/><stop offset=".3" stop-color="#f6f1e5"/><stop offset=".8" stop-color="#f6f1e5"/><stop offset="1" stop-color="#b7a582"/></linearGradient>
+<linearGradient id="metal" x1="0" x2="1"><stop stop-color="#44363f"/><stop offset=".5" stop-color="#c7a89a"/><stop offset="1" stop-color="#765957"/></linearGradient>
+<filter id="shadow" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dy="14" stdDeviation="15" flood-color="#5c4f48" flood-opacity=".23"/></filter></defs>
+<rect width="780" height="540" fill="url(#bg)"/>
+<circle cx="623" cy="130" r="180" fill="#fff" opacity=".22"/>
+<path d="M-100 235 Q300 45 900 190" fill="none" stroke="#fff" stroke-width="80" opacity=".16"/>
+<ellipse cx="398" cy="491" rx="285" ry="32" fill="#57473e" opacity=".1"/>
+<g transform="translate(-15,35) scale(.65)"><g filter="url(#shadow)">
+   <rect x="217" y="399" width="286" height="88" rx="29" fill="#b7a582" opacity=".83"/><ellipse cx="360" cy="401" rx="140" ry="27" fill="#fff" opacity=".62"/>
+   <rect x="211" y="458" width="298" height="214" rx="40" fill="url(#vessel)" stroke="#b7a582" stroke-opacity=".24" stroke-width="2"/>
+   <ellipse cx="360" cy="462" rx="149" ry="28" fill="#b7a582" opacity=".28"/>
+   <rect x="239" y="497" width="242" height="117" rx="11" fill="#fffbf6" opacity=".92"/>
+   <text x="360" y="525" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" letter-spacing="3" fill="#b7a582">PURELEAF</text>
+   <text x="360" y="552" font-family="Georgia,serif" font-size="20" text-anchor="middle" fill="#564a45">Ceramide Cloud Cream</text>
+   
+  </g></g>
+<g transform="translate(320,58) scale(.63)"><g filter="url(#shadow)"><rect x="252" y="298" width="216" height="385" rx="48" fill="url(#vessel)" stroke="#997ca4" stroke-opacity=".24" stroke-width="2"/><path d="M270 355 q90-20 185 0" stroke="#fff" opacity=".42" stroke-width="10" fill="none"/><rect x="320" y="245" width="80" height="69" rx="9" fill="#997ca4" opacity=".85"/><path d="M360 245 v-42 q0-10 12-10 h90 v17 h-76 v35Z" fill="#997ca4"/><rect x="445" y="203" width="34" height="10" rx="5" fill="#997ca4"/><g><rect x="273" y="395" width="174" height="205" rx="10" fill="#fcfaf6" opacity=".95"/><g text-anchor="middle" fill="#42403c" font-family="Georgia,serif">
+ <text x="360" y="454" font-size="13" letter-spacing="2.3" font-family="Arial,sans-serif">MOISTURIZERS</text>
+ <text x="360" y="484" font-size="17" font-weight="bold">Calm Skin Recovery</text><text x="360" y="506" font-size="17" font-weight="bold">Lotion</text>
+ <path d="M315 558 H405" stroke="#9e8c7d" opacity=".65"/>
+ <text x="360" y="576" font-size="13" font-family="Arial,sans-serif" letter-spacing="3">GLOWCART</text>
+ </g></g><path d="M285 330 v255" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".24"/></g></g>
+<rect x="35" y="33" rx="24" width="354" height="49" fill="#fff" opacity=".84"/>
+<text x="58" y="66" font-size="26" font-family="Georgia,serif" fill="#514940">Moisturizers</text>
+</svg>

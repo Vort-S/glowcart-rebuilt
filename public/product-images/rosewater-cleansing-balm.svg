@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 720 840" role="img" aria-label="Rosewater Cleansing Balm illustrated product package">
+<title>Maison Sol Rosewater Cleansing Balm — GlowCart catalog illustration</title>
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#efdadc"/><stop offset=".55" stop-color="#f9e8eb"/><stop offset="1" stop-color="#efdadc"/></linearGradient>
+<linearGradient id="vessel" x1="0" x2="1" y1=".2" y2=".8"><stop stop-color="#ffffff" stop-opacity=".8"/><stop offset=".24" stop-color="#e8b6bb"/><stop offset=".76" stop-color="#e8b6bb"/><stop offset="1" stop-color="#a87887" stop-opacity=".9"/></linearGradient>
+<linearGradient id="metal" x1="0" x2="1"><stop stop-color="#574743"/><stop offset=".25" stop-color="#c7a89a"/><stop offset=".65" stop-color="#765957"/><stop offset="1" stop-color="#e5cec4"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#fff" stop-opacity=".86"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<filter id="shadow" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="2" dy="18" stdDeviation="22" flood-color="#53443d" flood-opacity=".25"/></filter>
+</defs>
+<rect width="720" height="840" fill="url(#bg)"/>
+<circle cx="560" cy="170" r="260" fill="url(#light)" opacity=".9"/>
+<path d="M-100 180 Q250 100 550 280 T900 190 V-40 H-100Z" fill="#fff" opacity=".12"/>
+<ellipse cx="360" cy="698" rx="244" ry="40" fill="#5e5046" opacity=".095"/>
+<circle cx="110" cy="390" r="23" fill="none" stroke="#fff" stroke-width="4" opacity=".7"/><circle cx="575" cy="262" r="37" fill="none" stroke="#fff" stroke-width="5" opacity=".55"/><circle cx="581" cy="476" r="13" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/>
+<text x="62" y="73" font-family="Arial,sans-serif" font-size="18" letter-spacing="4" fill="#61564f" opacity=".85">MAISON SOL</text>
+<text x="62" y="110" font-family="Arial,sans-serif" font-size="14" letter-spacing="2.5" fill="#a87887">CLEANSERS</text>
+<g filter="url(#shadow)">
+   <ellipse cx="360" cy="443" rx="165" ry="55" fill="#eee9e4" stroke="#a87887" stroke-width="10"/><ellipse cx="360" cy="435" rx="143" ry="39" fill="#e8b6bb" stroke="#fff" stroke-width="8"/>
+   <rect x="211" y="450" width="298" height="214" rx="40" fill="url(#vessel)" stroke="#a87887" stroke-opacity=".24" stroke-width="2"/>
+   <ellipse cx="360" cy="453" rx="149" ry="28" fill="#a87887" opacity=".28"/>
+   <rect x="239" y="497" width="242" height="117" rx="11" fill="#fffbf6" opacity=".92"/>
+   <text x="360" y="525" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" letter-spacing="3" fill="#a87887">MAISON SOL</text>
+   <text x="360" y="552" font-family="Georgia,serif" font-size="20" text-anchor="middle" fill="#564a45">Rosewater Cleansing</text><text x="360" y="576" font-family="Georgia,serif" font-size="20" text-anchor="middle" fill="#564a45">Balm</text>
+   
+  </g>
+<rect x="0" y="710" width="720" height="130" fill="#fffdf9" opacity=".83"/>
+<path d="M61 734 H659" stroke="#a87887" opacity=".4"/>
+<text x="63" y="765" font-family="Georgia,serif" font-size="36" fill="#433e38">Rosewater Cleansing</text><text x="63" y="801" font-family="Georgia,serif" font-size="36" fill="#433e38">Balm</text>
+</svg>

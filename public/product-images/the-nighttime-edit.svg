@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 720 840" role="img" aria-label="The Nighttime Edit illustrated product package">
+<title>Maison Sol The Nighttime Edit — GlowCart catalog illustration</title>
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e3d9e6"/><stop offset=".55" stop-color="#f4edf7"/><stop offset="1" stop-color="#e3d9e6"/></linearGradient>
+<linearGradient id="vessel" x1="0" x2="1" y1=".2" y2=".8"><stop stop-color="#ffffff" stop-opacity=".8"/><stop offset=".24" stop-color="#a98fb7"/><stop offset=".76" stop-color="#a98fb7"/><stop offset="1" stop-color="#826e91" stop-opacity=".9"/></linearGradient>
+<linearGradient id="metal" x1="0" x2="1"><stop stop-color="#574743"/><stop offset=".25" stop-color="#c7a89a"/><stop offset=".65" stop-color="#765957"/><stop offset="1" stop-color="#e5cec4"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#fff" stop-opacity=".86"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<filter id="shadow" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="2" dy="18" stdDeviation="22" flood-color="#53443d" flood-opacity=".25"/></filter>
+</defs>
+<rect width="720" height="840" fill="url(#bg)"/>
+<circle cx="560" cy="170" r="260" fill="url(#light)" opacity=".9"/>
+<path d="M-100 180 Q250 100 550 280 T900 190 V-40 H-100Z" fill="#fff" opacity=".12"/>
+<ellipse cx="360" cy="698" rx="244" ry="40" fill="#5e5046" opacity=".095"/>
+<g stroke="#826e91" stroke-width="5" stroke-linecap="round" opacity=".5"><path d="M95 300 v45 m-22-23 h45"/><path d="M589 385 v60 m-30-30 h60"/><path d="M560 180 v26 m-13-13 h26"/></g><path d="M115 535 Q205 350 225 278" stroke="#826e91" stroke-width="8" opacity=".18" fill="none"/>
+<text x="62" y="73" font-family="Arial,sans-serif" font-size="18" letter-spacing="4" fill="#61564f" opacity=".85">MAISON SOL</text>
+<text x="62" y="110" font-family="Arial,sans-serif" font-size="14" letter-spacing="2.5" fill="#826e91">GIFT SETS</text>
+<g filter="url(#shadow)">
+ <path d="M210 424 l142-81 167 80 -143 73Z" fill="#a98fb7" stroke="#826e91" stroke-width="7"/>
+ <path d="M204 427 l172 75 v178 l-172-78Z" fill="#826e91" opacity=".89"/>
+ <path d="M376 500 l144-74 v180 l-144 74Z" fill="#a98fb7"/>
+ <path d="M301 459 v179" stroke="#fff" opacity=".55" stroke-width="25"/>
+ <path d="M439 466 v182" stroke="#fff" opacity=".42" stroke-width="22"/>
+ <path d="M258 389 v-57 a21 21 0 0 1 42 0 v53" fill="none" stroke="#826e91" stroke-width="20"/>
+ <rect x="327" y="314" width="60" height="93" rx="19" fill="#fffaf3" stroke="#826e91" stroke-width="4"/>
+ <path d="M352 315 v-39 h19 v39" stroke="#826e91" stroke-width="13"/>
+ <rect x="420" y="362" width="53" height="78" rx="12" fill="#fffaf3" stroke="#826e91" stroke-width="4"/>
+ <text x="449" y="394" font-size="13" fill="#826e91" font-family="Arial,sans-serif" text-anchor="middle">GLOW</text>
+ <path d="M268 501 l108 47 95-47" stroke="#fff" stroke-width="6" opacity=".4" fill="none"/>
+ </g>
+<rect x="0" y="710" width="720" height="130" fill="#fffdf9" opacity=".83"/>
+<path d="M61 734 H659" stroke="#826e91" opacity=".4"/>
+<text x="63" y="789" font-family="Georgia,serif" font-size="41" fill="#433e38">The Nighttime Edit</text>
+</svg>

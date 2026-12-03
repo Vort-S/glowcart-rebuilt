@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="540" viewBox="0 0 780 540" role="img" aria-label="Makeup collection illustration">
+<title>GlowCart Makeup collection illustration</title>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f9e9eb"/><stop offset="1" stop-color="#efd7da"/></linearGradient>
+<linearGradient id="vessel" x1="0" x2="1"><stop stop-color="#fff" stop-opacity=".88"/><stop offset=".3" stop-color="#d48092"/><stop offset=".8" stop-color="#d48092"/><stop offset="1" stop-color="#a55568"/></linearGradient>
+<linearGradient id="metal" x1="0" x2="1"><stop stop-color="#44363f"/><stop offset=".5" stop-color="#c7a89a"/><stop offset="1" stop-color="#765957"/></linearGradient>
+<filter id="shadow" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dy="14" stdDeviation="15" flood-color="#5c4f48" flood-opacity=".23"/></filter></defs>
+<rect width="780" height="540" fill="url(#bg)"/>
+<circle cx="623" cy="130" r="180" fill="#fff" opacity=".22"/>
+<path d="M-100 235 Q300 45 900 190" fill="none" stroke="#fff" stroke-width="80" opacity=".16"/>
+<ellipse cx="398" cy="491" rx="285" ry="32" fill="#57473e" opacity=".1"/>
+<g transform="translate(-15,35) scale(.65)"><g filter="url(#shadow)"><ellipse cx="360" cy="517" rx="167" ry="133" fill="#a55568" opacity=".72"/><ellipse cx="360" cy="511" rx="156" ry="124" fill="#e9dfd9" stroke="#f8f3ed" stroke-width="13"/><ellipse cx="360" cy="510" rx="132" ry="104" fill="#d48092" opacity=".88"/><ellipse cx="313" cy="473" rx="56" ry="34" fill="#fff" opacity=".15"/><path d="M256 551 q110 52 207-14" stroke="#fff" stroke-width="9" opacity=".17" fill="none"/><rect x="247" y="603" width="226" height="62" rx="18" fill="#a55568"/><text x="360" y="641" font-family="Georgia,serif" font-size="18" text-anchor="middle" fill="#fff">Bloom Theory</text></g></g>
+<g transform="translate(320,58) scale(.63)"><g filter="url(#shadow)"><rect x="264" y="295" width="192" height="376" rx="29" fill="url(#vessel)" stroke="#9b7562" stroke-opacity=".24" stroke-width="2"/><rect x="324" y="233" width="72" height="73" rx="13" fill="#9b7562"/><path d="M348 234 v-40 h76 v16 h-59 v24Z" fill="#9b7562"/><g><rect x="273" y="395" width="174" height="205" rx="10" fill="#fcfaf6" opacity=".95"/><g text-anchor="middle" fill="#42403c" font-family="Georgia,serif">
+ <text x="360" y="454" font-size="13" letter-spacing="2.3" font-family="Arial,sans-serif">MAKEUP</text>
+ <text x="360" y="484" font-size="17" font-weight="bold">Fresh Face Skin Ti</text><text x="360" y="506" font-size="17" font-weight="bold">nt</text>
+ <path d="M315 558 H405" stroke="#9e8c7d" opacity=".65"/>
+ <text x="360" y="576" font-size="13" font-family="Arial,sans-serif" letter-spacing="3">GLOWCART</text>
+ </g></g><path d="M287 342 v240" stroke="#fff" opacity=".25" stroke-width="9"/></g></g>
+<rect x="35" y="33" rx="24" width="226" height="49" fill="#fff" opacity=".84"/>
+<text x="58" y="66" font-size="26" font-family="Georgia,serif" fill="#514940">Makeup</text>
+</svg>

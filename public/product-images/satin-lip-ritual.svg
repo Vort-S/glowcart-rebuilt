@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 720 840" role="img" aria-label="Satin Lip Ritual illustrated product package">
+<title>Maison Sol Satin Lip Ritual — GlowCart catalog illustration</title>
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e9d8db"/><stop offset=".55" stop-color="#f7e9ec"/><stop offset="1" stop-color="#e9d8db"/></linearGradient>
+<linearGradient id="vessel" x1="0" x2="1" y1=".2" y2=".8"><stop stop-color="#ffffff" stop-opacity=".8"/><stop offset=".24" stop-color="#ad5866"/><stop offset=".76" stop-color="#ad5866"/><stop offset="1" stop-color="#873746" stop-opacity=".9"/></linearGradient>
+<linearGradient id="metal" x1="0" x2="1"><stop stop-color="#574743"/><stop offset=".25" stop-color="#c7a89a"/><stop offset=".65" stop-color="#765957"/><stop offset="1" stop-color="#e5cec4"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#fff" stop-opacity=".86"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<filter id="shadow" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="2" dy="18" stdDeviation="22" flood-color="#53443d" flood-opacity=".25"/></filter>
+</defs>
+<rect width="720" height="840" fill="url(#bg)"/>
+<circle cx="560" cy="170" r="260" fill="url(#light)" opacity=".9"/>
+<path d="M-100 180 Q250 100 550 280 T900 190 V-40 H-100Z" fill="#fff" opacity=".12"/>
+<ellipse cx="360" cy="698" rx="244" ry="40" fill="#5e5046" opacity=".095"/>
+<circle cx="102" cy="486" r="68" fill="#873746" opacity=".21"/><circle cx="608" cy="322" r="47" fill="#873746" opacity=".28"/><g stroke="#873746" stroke-width="5" stroke-linecap="round" opacity=".5"><path d="M95 300 v45 m-22-23 h45"/><path d="M589 385 v60 m-30-30 h60"/><path d="M560 180 v26 m-13-13 h26"/></g>
+<text x="62" y="73" font-family="Arial,sans-serif" font-size="18" letter-spacing="4" fill="#61564f" opacity=".85">MAISON SOL</text>
+<text x="62" y="110" font-family="Arial,sans-serif" font-size="14" letter-spacing="2.5" fill="#873746">MAKEUP</text>
+<g filter="url(#shadow)"><rect x="318" y="430" width="84" height="228" rx="9" fill="#873746"/><rect x="308" y="445" width="104" height="210" rx="8" fill="url(#metal)" opacity=".75"/><rect x="331" y="335" width="58" height="112" rx="6" fill="#ad5866"/><path d="M331 341 L331 298 Q356 271 388 294 V342Z" fill="#ad5866"/><path d="M337 303 Q359 279 383 299" fill="none" stroke="#fff" stroke-width="5" opacity=".4"/><rect x="318" y="562" width="84" height="26" fill="#873746"/><text x="360" y="621" font-family="Georgia,serif" font-size="14" text-anchor="middle" fill="#fff">Maison Sol</text></g>
+<rect x="0" y="710" width="720" height="130" fill="#fffdf9" opacity=".83"/>
+<path d="M61 734 H659" stroke="#873746" opacity=".4"/>
+<text x="63" y="789" font-family="Georgia,serif" font-size="41" fill="#433e38">Satin Lip Ritual</text>
+</svg>

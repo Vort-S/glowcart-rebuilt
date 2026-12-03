@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 720 840" role="img" aria-label="Silk Repair Hair Mask illustrated product package">
+<title>Bloom Theory Silk Repair Hair Mask — GlowCart catalog illustration</title>
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ebded7"/><stop offset=".55" stop-color="#f7ece3"/><stop offset="1" stop-color="#ebded7"/></linearGradient>
+<linearGradient id="vessel" x1="0" x2="1" y1=".2" y2=".8"><stop stop-color="#ffffff" stop-opacity=".8"/><stop offset=".24" stop-color="#dcc6ad"/><stop offset=".76" stop-color="#dcc6ad"/><stop offset="1" stop-color="#aa8a76" stop-opacity=".9"/></linearGradient>
+<linearGradient id="metal" x1="0" x2="1"><stop stop-color="#574743"/><stop offset=".25" stop-color="#c7a89a"/><stop offset=".65" stop-color="#765957"/><stop offset="1" stop-color="#e5cec4"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#fff" stop-opacity=".86"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<filter id="shadow" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="2" dy="18" stdDeviation="22" flood-color="#53443d" flood-opacity=".25"/></filter>
+</defs>
+<rect width="720" height="840" fill="url(#bg)"/>
+<circle cx="560" cy="170" r="260" fill="url(#light)" opacity=".9"/>
+<path d="M-100 180 Q250 100 550 280 T900 190 V-40 H-100Z" fill="#fff" opacity=".12"/>
+<ellipse cx="360" cy="698" rx="244" ry="40" fill="#5e5046" opacity=".095"/>
+<g fill="#aa8a76" opacity=".35"><path d="M90 625 Q100 510 178 464 Q168 550 90 625Z"/><path d="M95 618 Q45 545 69 470 Q115 522 95 618Z"/><path d="M608 610 Q551 505 578 445 Q652 500 608 610Z"/></g>
+<text x="62" y="73" font-family="Arial,sans-serif" font-size="18" letter-spacing="4" fill="#61564f" opacity=".85">BLOOM THEORY</text>
+<text x="62" y="110" font-family="Arial,sans-serif" font-size="14" letter-spacing="2.5" fill="#aa8a76">HAIR CARE</text>
+<g filter="url(#shadow)">
+   <rect x="217" y="399" width="286" height="88" rx="29" fill="#aa8a76" opacity=".83"/><ellipse cx="360" cy="401" rx="140" ry="27" fill="#fff" opacity=".62"/>
+   <rect x="211" y="458" width="298" height="214" rx="40" fill="url(#vessel)" stroke="#aa8a76" stroke-opacity=".24" stroke-width="2"/>
+   <ellipse cx="360" cy="462" rx="149" ry="28" fill="#aa8a76" opacity=".28"/>
+   <rect x="239" y="497" width="242" height="117" rx="11" fill="#fffbf6" opacity=".92"/>
+   <text x="360" y="525" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" letter-spacing="3" fill="#aa8a76">BLOOM THEORY</text>
+   <text x="360" y="552" font-family="Georgia,serif" font-size="20" text-anchor="middle" fill="#564a45">Silk Repair Hair Mask</text>
+   
+  </g>
+<rect x="0" y="710" width="720" height="130" fill="#fffdf9" opacity=".83"/>
+<path d="M61 734 H659" stroke="#aa8a76" opacity=".4"/>
+<text x="63" y="789" font-family="Georgia,serif" font-size="41" fill="#433e38">Silk Repair Hair Mask</text>
+</svg>
