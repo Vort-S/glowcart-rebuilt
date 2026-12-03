@@ -1,0 +1,46 @@
+// Representative, freely usable stock photography for this university demonstration.
+// These are not photographs of the fictional GlowCart products or their packaging.
+export const STOCK_PHOTOS: Record<string,string> = {
+  "cloud-milk-gentle-cleanser": "https://images.unsplash.com/photo-1739092188155-acea25a6c6a8?auto=format&fit=crop&w=1200&q=82",
+  "green-tea-foam-cleanser": "https://images.unsplash.com/photo-1763622499218-37fdfc7a590a?auto=format&fit=crop&w=1200&q=82",
+  "rosewater-cleansing-balm": "https://images.unsplash.com/photo-1564594218151-a67498fb2922?auto=format&fit=crop&w=1200&q=82",
+  "citrus-brightening-wash": "https://images.unsplash.com/photo-1745141063798-7fa04698ea80?auto=format&fit=crop&w=1200&q=82",
+  "vitamin-c-glow-drops": "https://images.unsplash.com/photo-1747303969063-3b90bcb3942e?auto=format&fit=crop&w=1200&q=82",
+  "barrier-repair-niacinamide": "https://images.unsplash.com/photo-1775620854129-ffebcc424f83?auto=format&fit=crop&w=1200&q=82",
+  "midnight-retinol-serum": "https://images.unsplash.com/photo-1768254636839-9a2d2619c861?auto=format&fit=crop&w=1200&q=82",
+  "hydra-dew-hyaluronic-serum": "https://images.unsplash.com/photo-1764694187721-a5035d777fdf?auto=format&fit=crop&w=1200&q=82",
+  "ceramide-cloud-cream": "https://images.unsplash.com/photo-1744309694479-d322305c541a?auto=format&fit=crop&w=1200&q=82",
+  "oil-free-daily-gel": "https://images.unsplash.com/photo-1772191530787-b9546da02fbc?auto=format&fit=crop&w=1200&q=82",
+  "calm-skin-recovery-lotion": "https://images.unsplash.com/photo-1771053393647-a8c75798f58d?auto=format&fit=crop&w=1200&q=82",
+  "peptide-firming-night-cream": "https://images.unsplash.com/photo-1764694071508-e4b1efcd39bc?auto=format&fit=crop&w=1200&q=82",
+  "everyday-mineral-spf-50": "https://images.unsplash.com/photo-1721913395444-0cd6856a864c?auto=format&fit=crop&w=1200&q=82",
+  "invisible-sun-gel-spf-50": "https://images.unsplash.com/photo-1698912069385-30a7acc9fa4f?auto=format&fit=crop&w=1200&q=82",
+  "glow-tint-spf-30": "https://images.unsplash.com/photo-1674867688570-1ec1ff21f597?auto=format&fit=crop&w=1200&q=82",
+  "silky-sun-fluid-spf-45": "https://images.unsplash.com/photo-1698906821280-34072d3ac1be?auto=format&fit=crop&w=1200&q=82",
+  "petal-cream-blush": "https://images.unsplash.com/photo-1512207841927-e233f469a877?auto=format&fit=crop&w=1200&q=82",
+  "satin-lip-ritual": "https://images.unsplash.com/photo-1625093742435-6fa192b6fb10?auto=format&fit=crop&w=1200&q=82",
+  "fresh-face-skin-tint": "https://images.unsplash.com/photo-1776015036380-4022fe844ed8?auto=format&fit=crop&w=1200&q=82",
+  "golden-hour-highlighter": "https://images.unsplash.com/photo-1583241800804-8eea95214a87?auto=format&fit=crop&w=1200&q=82",
+  "scalp-reset-shampoo": "https://images.unsplash.com/photo-1762827990160-9f2d35fb0fd5?auto=format&fit=crop&w=1200&q=82",
+  "silk-repair-hair-mask": "https://images.unsplash.com/photo-1732861612244-5704d12e9397?auto=format&fit=crop&w=1200&q=82",
+  "rosemary-root-elixir": "https://images.unsplash.com/photo-1643123158489-634259c983b3?auto=format&fit=crop&w=1200&q=82",
+  "coconut-leave-in-mist": "https://images.unsplash.com/photo-1775126251032-9c059d356b2b?auto=format&fit=crop&w=1200&q=82",
+  "lavender-body-wash": "https://images.unsplash.com/photo-1653919142433-0a3bcafced54?auto=format&fit=crop&w=1200&q=82",
+  "shea-velvet-body-butter": "https://images.unsplash.com/photo-1638131163449-70059e10de6a?auto=format&fit=crop&w=1200&q=82",
+  "sugar-rose-body-polish": "https://images.unsplash.com/photo-1728842931902-7c3069ae0852?auto=format&fit=crop&w=1200&q=82",
+  "soft-hands-recovery-cream": "https://images.unsplash.com/photo-1639723457376-dc511d1258fa?auto=format&fit=crop&w=1200&q=82",
+  "the-morning-ritual-set": "https://images.unsplash.com/photo-1765963449601-02d96e3dcfcb?auto=format&fit=crop&w=1200&q=82",
+  "calm-restore-gift-box": "https://images.unsplash.com/photo-1783749924257-d8d1d727e844?auto=format&fit=crop&w=1200&q=82",
+  "weekend-glow-essentials": "https://images.unsplash.com/photo-1772987714654-2df39af2c658?auto=format&fit=crop&w=1200&q=82",
+  "the-nighttime-edit": "https://images.unsplash.com/photo-1592150282082-37698debe277?auto=format&fit=crop&w=1200&q=82"
+};
+export const CATEGORY_STOCK_PHOTOS: Record<string,string> = {
+  "Cleansers": "https://images.unsplash.com/photo-1739092188155-acea25a6c6a8?auto=format&fit=crop&w=900&q=82",
+  "Serums": "https://images.unsplash.com/photo-1773187973415-2c85a99aaa82?auto=format&fit=crop&w=900&q=82",
+  "Moisturizers": "https://images.unsplash.com/photo-1744309694479-d322305c541a?auto=format&fit=crop&w=900&q=82",
+  "Sunscreen": "https://images.unsplash.com/photo-1721913395444-0cd6856a864c?auto=format&fit=crop&w=900&q=82",
+  "Makeup": "https://images.unsplash.com/photo-1512207841927-e233f469a877?auto=format&fit=crop&w=900&q=82",
+  "Hair care": "https://images.unsplash.com/photo-1686121544835-ce3f852fc86d?auto=format&fit=crop&w=900&q=82",
+  "Body care": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=900&q=82",
+  "Gift sets": "https://images.unsplash.com/photo-1765963449601-02d96e3dcfcb?auto=format&fit=crop&w=900&q=82"
+};
